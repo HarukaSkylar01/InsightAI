@@ -103,8 +103,3 @@ data/                  dataset (tidak ada di repositori deploy)
    py -m streamlit run app.py
    ```
 4. Buka `http://localhost:8501` di browser.
-
-## Penggunaan AI generatif
-
-- Gemma (Google): menghasilkan teks kelas AI pada dataset AI Text.
-- Claude (Anthropic) dan Gemini (Google): membantu penyusunan kode, penjelasan konsep, dan penyuntingan teks. Seluruh hasilnya diperiksa dan diuji oleh anggota kelompok.
